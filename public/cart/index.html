@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - Campus Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Campus Marketplace</h1>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/cart/">Shopping Cart</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <h2>Shopping Cart</h2>
+
+        <div id="error-banner" role="alert"></div>
+
+        <section class="card">
+            <h3>Add Product</h3>
+
+            <form id="add-form">
+
+                <label for="product">Product</label>
+                <select id="product" required>
+                    <option value="">Select a product</option>
+                </select>
+
+                <label for="quantity">Quantity</label>
+                <input type="number" id="quantity" min="1" value="1" required>
+
+                <button type="submit">Add to Cart</button>
+
+            </form>
+        </section>
+
+        <section class="card">
+
+            <h3>Cart Items</h3>
+
+            <p id="empty-message">Your cart is empty.</p>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>Unit Price</th>
+                            <th>Quantity</th>
+                            <th>Subtotal</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="cart-items"></tbody>
+                </table>
+            </div>
+
+            <div class="summary">
+                <h3>Total: $<span id="total">0.00</span></h3>
+            </div>
+
+            <a href="/" class="continue-button">
+                Continue Shopping
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Campus Marketplace | ITCS333</p>
+    </footer>
+
+    <script src="/app.js"></script>
+    <script src="cart.js"></script>
+
+</body>
+</html>
