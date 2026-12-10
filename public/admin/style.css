@@ -1,0 +1,275 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    background-color: #fff0f6;
+    color: #54213d;
+    line-height: 1.5;
+}
+
+/* Header */
+
+header {
+    background-color: #a82d68;
+    color: white;
+    padding: 28px 40px;
+    border-bottom: 5px dotted #ffdf65;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 30px;
+    letter-spacing: 1px;
+}
+
+header h2 {
+    margin: 8px 0 0;
+    font-size: 15px;
+    color: #fbd1e5;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Main Layout */
+
+main {
+    max-width: 1150px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 2px solid #efb5d0;
+    border-radius: 16px;
+    box-shadow: 5px 5px 0 #f4c9de;
+    overflow-x: auto;
+}
+
+section h2 {
+    margin: 0 0 22px;
+    color: #a82d68;
+    font-size: 23px;
+}
+
+section h2::before {
+    content: '◆';
+    color: #d94b91;
+    margin-right: 10px;
+}
+
+/* Product Form */
+
+#product-form {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    align-items: center;
+    gap: 15px;
+    background-color: #fff8fb;
+    padding: 22px;
+    border: 1px dashed #e7a0c3;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+label {
+    color: #793a5b;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #edc1d6;
+    border-radius: 8px;
+    background-color: white;
+    color: #54213d;
+    font-size: 14px;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #d94b91;
+    box-shadow: 0 0 0 3px #fce0ed;
+}
+
+/* Buttons */
+
+button {
+    border: none;
+    border-radius: 8px;
+    padding: 11px 18px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+#save-button {
+    background-color: #d94b91;
+    color: white;
+    box-shadow: 0 3px 0 #a82d68;
+}
+
+#save-button:hover {
+    background-color: #c23b7d;
+}
+
+#cancel-button {
+    background-color: #f8dce9;
+    color: #793a5b;
+}
+
+#cancel-button:hover {
+    background-color: #efbdd5;
+}
+
+/* Tables */
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-top: 20px;
+    font-size: 14px;
+    border: 1px solid #efb5d0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background-color: #a82d68;
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+td {
+    padding: 14px;
+    border-bottom: 1px solid #f4dce8;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #fff5fa;
+}
+
+tbody tr:hover {
+    background-color: #fce0ed;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Edit and Delete Buttons */
+
+#products-table button {
+    padding: 8px 14px;
+    margin: 3px;
+    font-size: 13px;
+}
+
+#products-table button:first-child {
+    background-color: #ffe58a;
+    color: #694e16;
+}
+
+#products-table button:first-child:hover {
+    background-color: #ffda57;
+}
+
+#products-table button:last-child {
+    background-color: #f9c6d9;
+    color: #9e2457;
+}
+
+#products-table button:last-child:hover {
+    background-color: #f2a8c6;
+}
+
+/* Product Messages */
+
+#product-message {
+    color: #a82d68;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+/* Error Banner */
+
+#error-banner {
+    background-color: #ffe0e9;
+    color: #9e2457;
+    border: 1px solid #e99bb9;
+    border-left: 5px solid #d94b91;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+/* Sales Report */
+
+#report-button {
+    background-color: #a82d68;
+    color: white;
+    box-shadow: 0 3px 0 #793a5b;
+}
+
+#report-button:hover {
+    background-color: #c23b7d;
+}
+
+#revenue {
+    display: inline-block;
+    padding: 10px 22px;
+    background-color: #fff1b8;
+    color: #84601e;
+    border: 2px solid #ffdf65;
+    border-radius: 10px;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+    header {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    main {
+        margin: 15px auto;
+        padding: 0 12px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    #product-form {
+        grid-template-columns: 1fr;
+        padding: 15px;
+        gap: 10px;
+    }
+
+    table {
+        min-width: 550px;
+    }
+}
