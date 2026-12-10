@@ -3,7 +3,7 @@
 ## Members & module allocation
 | Student ID | Name | Module(s) owned |
 |---|---|---|
-| 20XXXXXX |  | m1_auth |
+| 202403840 | Zahraa Jaafar Ateya | m1_auth |
 | 20XXXXXX |  | m2_catalog |
 | 202310738|  Khadija Hamza Ali Almadhoob  | m3_cart |
 | 20XXXXXX |  | m4_orders |
