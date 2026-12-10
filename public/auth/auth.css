@@ -1,0 +1,91 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f6f9;
+}
+
+header {
+    padding: 16px 24px;
+    background-color: white;
+    border-bottom: 2px solid #1a4f8a;
+}
+
+header h1 {
+    color: #1a4f8a;
+}
+
+nav a {
+    color: #1a4f8a;
+    margin-right: 20px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    padding: 24px;
+}
+
+.auth-card {
+    max-width: 400px;
+    margin: 30px auto;
+    padding: 24px;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+h2 {
+    color: #1a4f8a;
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: #1a4f8a;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #143b68;
+}
+
+a {
+    color: #1a4f8a;
+}
+
+#message {
+    text-align: center;
+    color: #b71c1c;
+}
+
+.error-banner {
+    background-color: #fdecea;
+    color: #b71c1c;
+    border: 1px solid #f5c6c0;
+    padding: 10px 14px;
+    border-radius: 4px;
+    margin: 12px 0;
+    display: none;
+}

@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Account - Campus Marketplace</title>
+    <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+
+    <header>
+        <h1>Campus Marketplace</h1>
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <main>
+        <div id="error-banner" class="error-banner" role="alert"></div>
+
+        <section class="auth-card">
+            <h2>My Account</h2>
+
+            <p>User ID: <span id="user-id"></span></p>
+
+            <p>Username: <span id="account-username"></span></p>
+
+            <p>Account Type: <span id="account-type"></span></p>
+
+            <button type="button" id="logout-button">
+                Logout
+            </button>
+
+            <p id="message"></p>
+        </section>
+    </main>
+
+    <script src="../app.js"></script>
+    <script src="auth.js"></script>
+
+</body>
+</html>
