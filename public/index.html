@@ -1,31 +1,161 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Campus Marketplace</title>
+
   <style>
-    body { font-family: Arial, sans-serif; margin: 0; }
-    header { padding: 16px 24px; border-bottom: 2px solid #1a4f8a; }
-    main { padding: 24px; }
-    .error-banner { background: #fdecea; color: #b71c1c; border: 1px solid #f5c6c0;
-      padding: 10px 14px; border-radius: 4px; margin: 12px 0; display: none; }
-    .products { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-    .card { border: 1px solid #ccc; border-radius: 6px; padding: 12px; }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f5f7fa;
+      color: #243247;
+    }
+
+    header {
+      padding: 20px 30px;
+      background: #1a4f8a;
+      color: white;
+    }
+
+    main {
+      padding: 30px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-bottom: 25px;
+    }
+
+    input, select {
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 15px;
+    }
+
+    input {
+      flex: 1;
+      min-width: 180px;
+    }
+
+    button {
+      background: #1a4f8a;
+      color: white;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #123a65;
+    }
+
+    .error-banner {
+      background: #fdecea;
+      color: #b71c1c;
+      border: 1px solid #f5c6c0;
+      padding: 10px 14px;
+      border-radius: 4px;
+      margin: 12px 0;
+      display: none;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+    }
+
+    .price {
+      color: #1a4f8a;
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .stock {
+      color: #555;
+      font-size: 14px;
+    }
+
+    #product-details {
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 20px;
+      margin-top: 25px;
+    }
+
+    nav a {
+      color: white;
+      margin-right: 20px;
+      text-decoration: none;
+    }
   </style>
 </head>
+
 <body>
+
   <header>
     <h1>Campus Marketplace</h1>
-    <nav id="nav"></nav>
+    <nav id="nav">
+      <a href="/index.html">Products</a>
+      <a href="/auth/login.html">Login</a>
+      <a href="/auth/register.html">Register</a>
+      <a href="/cart/index.html">Cart</a>
+    </nav>
   </header>
+
   <main>
-    <div id="error-banner" class="error-banner" role="alert"></div>
+    <div id="error-banner"
+         class="error-banner"
+         role="alert"></div>
+
     <section id="app">
-      <h2>Products</h2>
+      <h2>Product Catalog</h2>
+
+      <div class="filters">
+        <input type="search"
+               id="search-input"
+               placeholder="Search products..."
+               aria-label="Search products">
+
+        <select id="category-filter"
+                aria-label="Filter by category">
+          <option value="">All Categories</option>
+        </select>
+
+        <button id="search-btn">Search</button>
+        <button id="reset-btn">Reset</button>
+      </div>
+
       <div id="product-list" class="products"></div>
+
+      <section id="product-details" hidden>
+        <h2>Product Details</h2>
+        <div id="details-content"></div>
+        <button id="close-details">Close</button>
+      </section>
+
     </section>
   </main>
+
   <script src="app.js"></script>
+
 </body>
 </html>
